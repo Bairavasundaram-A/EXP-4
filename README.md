@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="Screenshot 2026-11-26 153100" src="https://github.com/user-attachments/assets/fd1c967e-6eff-463d-a4ad-0f64e791ebca" /># EXPERIMENT NO. 4 – HALF WAVE AND FULL WAVE BRIDGE RECTIFIERS
 
 | **Name:** |BAIRAVASUNDARAM A| **Reg. No.:** | 26018731 |
 |---|---|---|---|
